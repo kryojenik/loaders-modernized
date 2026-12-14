@@ -58,7 +58,7 @@ An API is available so that overhaul and belt mods can directly add loaders.
 - Space Exploration
 - Bob's Logistics
 - Pyanodons
-- 5Dim's New Transport
+- Dimensional Engineering Transport
 - Ultimate Belts Space Age
 - Extended Vanilla: Modular Logistics & Robotics
 - Iper Belt
