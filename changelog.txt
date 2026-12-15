@@ -1,6 +1,6 @@
 ---------------------------------------------------------------------------------------------------
 Version: 2.1.5
-Date: ????
+Date: 2026-12-14
   Changes:
     - Update translations from Crowdin.
     - Move Dimensional Engineering (5Dim) local strings into integrations mod.
