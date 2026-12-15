@@ -44,6 +44,7 @@
 ---@field players table<integer, LMPlayerData>                         Indexed by player_index.
 ---@field fast_replace_variant table<int, table<string, LMVariantFlags>>  surface_index → pos_key → flags.
 ---@field variants table<string, true>                                 All known mdrn-loader variant entity names.
+---@field snapping_enabled boolean                                     Will the loaders direction be snapped based on adjacent entities.
 ---@field lu_migration_complete? boolean                               Set when the loader-utils entity migration has run; nil'd after the first reminder fires.
 
 -- ─── Settings cache type (prototype stage only) ───────────────────────────────
